@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-07T15:22:45 IST" name="Suite" finished-at="2026-12-07T15:22:58 IST" duration-ms="13149">
+    <groups>
+    </groups>
+    <test started-at="2026-12-07T15:22:45 IST" name="Test" finished-at="2026-12-07T15:22:58 IST" duration-ms="13149">
+      <class name="test.LoginTest">
+        <test-method is-config="true" signature="opensetup()[pri:0, instance:test.LoginTest@477b4cdf]" started-at="2026-12-07T15:22:45 IST" name="opensetup" finished-at="2026-12-07T15:22:50 IST" duration-ms="4941" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- opensetup -->
+        <test-method is-config="true" signature="objMthd()[pri:0, instance:test.LoginTest@477b4cdf]" started-at="2026-12-07T15:22:50 IST" name="objMthd" finished-at="2026-12-07T15:22:50 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objMthd -->
+        <test-method signature="logTest()[pri:1, instance:test.LoginTest@477b4cdf]" started-at="2026-12-07T15:22:50 IST" name="logTest" finished-at="2026-12-07T15:22:50 IST" duration-ms="105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logTest -->
+        <test-method is-config="true" signature="objMthd()[pri:0, instance:test.LoginTest@477b4cdf]" started-at="2026-12-07T15:22:50 IST" name="objMthd" finished-at="2026-12-07T15:22:50 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objMthd -->
+        <test-method signature="subTest()[pri:2, instance:test.LoginTest@477b4cdf]" started-at="2026-12-07T15:22:50 IST" name="subTest" finished-at="2026-12-07T15:22:53 IST" duration-ms="3602" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- subTest -->
+        <test-method signature="passTest()[pri:3, instance:test.LoginTest@477b4cdf]" started-at="2026-12-07T15:22:53 IST" name="passTest" finished-at="2026-12-07T15:22:53 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- passTest -->
+        <test-method is-config="true" signature="objMthd()[pri:0, instance:test.LoginTest@477b4cdf]" started-at="2026-12-07T15:22:53 IST" name="objMthd" finished-at="2026-12-07T15:22:53 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objMthd -->
+      </class> <!-- test.LoginTest -->
+      <class name="test.VerifyTest">
+        <test-method is-config="true" signature="objMthd()[pri:0, instance:test.VerifyTest@1e800aaa]" started-at="2026-12-07T15:22:53 IST" name="objMthd" finished-at="2026-12-07T15:22:53 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objMthd -->
+        <test-method signature="msgTest()[pri:1, instance:test.VerifyTest@1e800aaa]" started-at="2026-12-07T15:22:53 IST" name="msgTest" finished-at="2026-12-07T15:22:53 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- msgTest -->
+        <test-method signature="logouTest()[pri:2, instance:test.VerifyTest@1e800aaa]" started-at="2026-12-07T15:22:53 IST" name="logouTest" finished-at="2026-12-07T15:22:58 IST" duration-ms="4185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logouTest -->
+        <test-method is-config="true" signature="objMthd()[pri:0, instance:test.VerifyTest@1e800aaa]" started-at="2026-12-07T15:22:53 IST" name="objMthd" finished-at="2026-12-07T15:22:53 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objMthd -->
+      </class> <!-- test.VerifyTest -->
+      <class name="test.ReloginTest">
+        <test-method signature="logTest()[pri:1, instance:test.ReloginTest@185a6e9]" started-at="2026-12-07T15:22:58 IST" name="logTest" finished-at="2026-12-07T15:22:58 IST" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logTest -->
+        <test-method is-config="true" signature="objMthd()[pri:0, instance:test.ReloginTest@185a6e9]" started-at="2026-12-07T15:22:58 IST" name="objMthd" finished-at="2026-12-07T15:22:58 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objMthd -->
+        <test-method signature="subTest()[pri:2, instance:test.ReloginTest@185a6e9]" started-at="2026-12-07T15:22:58 IST" name="subTest" finished-at="2026-12-07T15:22:58 IST" duration-ms="37" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- subTest -->
+        <test-method is-config="true" signature="objMthd()[pri:0, instance:test.ReloginTest@185a6e9]" started-at="2026-12-07T15:22:58 IST" name="objMthd" finished-at="2026-12-07T15:22:58 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objMthd -->
+        <test-method is-config="true" signature="objMthd()[pri:0, instance:test.ReloginTest@185a6e9]" started-at="2026-12-07T15:22:58 IST" name="objMthd" finished-at="2026-12-07T15:22:58 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objMthd -->
+        <test-method signature="errorTest()[pri:3, instance:test.ReloginTest@185a6e9]" started-at="2026-12-07T15:22:58 IST" name="errorTest" finished-at="2026-12-07T15:22:58 IST" duration-ms="73" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- errorTest -->
+      </class> <!-- test.ReloginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
